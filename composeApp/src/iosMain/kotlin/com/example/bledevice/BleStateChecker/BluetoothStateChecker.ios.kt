@@ -24,3 +24,4 @@ class IOSBluetoothStateChecker : BluetoothStateChecker {
 actual fun rememberBluetoothStateChecker(): BluetoothStateChecker {
     return remember { IOSBluetoothStateChecker() }
 }
+

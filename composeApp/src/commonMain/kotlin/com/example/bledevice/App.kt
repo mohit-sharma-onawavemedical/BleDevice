@@ -20,13 +20,15 @@ import bledevice.composeapp.generated.resources.Res
 import bledevice.composeapp.generated.resources.compose_multiplatform
 import com.example.bledevice.permissions.PermissionRoute
 import com.example.bledevice.permissions.PermissionScreen
+import com.example.bledevice.screens.connection.ConnectToBtScreen
 
 @Composable
 @Preview
 fun App() {
     MaterialTheme {
 
-        PermissionRoute()
+        // PermissionRoute()
+        ConnectToBtScreen()
 
 //        var showContent by remember { mutableStateOf(false) }
 //        Column(

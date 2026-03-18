@@ -32,12 +32,18 @@ kotlin {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.androidx.activity.compose)
             implementation(libs.koin.android)
+            implementation(libs.kable.permissions)
+            implementation(libs.coroutines.android)
         }
         commonMain.dependencies {
 
             api(libs.moko.permissions)
             implementation(libs.moko.bluetooth)
             implementation(libs.moko.compose)
+
+            implementation(libs.kable)
+            implementation(libs.coroutines)
+            implementation(libs.serialization)
 
             implementation(project.dependencies.platform(libs.koin.bom))
             implementation(libs.koin.compose)
